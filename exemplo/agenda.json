@@ -1,0 +1,9 @@
+{
+  "comunidade": "Coletivo de Fotografia Serra (fictício)",
+  "referencia": "2026-12-16",
+  "eventos": [
+    {"id": "F1", "titulo": "Saída fotográfica ao amanhecer", "formato": "presencial", "quando": "2026-12-20T05:30", "duracao_min": 150, "capacidade": 15, "confirmados": 14, "lista_espera": 3, "local": "Mirante da Serra (fictício)"},
+    {"id": "F2", "titulo": "Crítica de portfólio online", "formato": "online", "quando": "2026-12-21T20:00", "duracao_min": 90, "capacidade": 12, "confirmados": 8, "lista_espera": 0, "local": "sala virtual do coletivo"},
+    {"id": "F3", "titulo": "Exposição relâmpago na praça", "formato": "presencial", "quando": "2026-12-27T16:00", "duracao_min": 180, "capacidade": 80, "confirmados": 31, "lista_espera": 0, "local": "Praça das Figueiras (fictícia)"}
+  ]
+}
